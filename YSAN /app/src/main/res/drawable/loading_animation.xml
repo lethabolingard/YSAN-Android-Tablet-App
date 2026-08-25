@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Frame animation: I use this as a loading indicator when the DB is queried.
+    It cycles through 4 coloured circle drawables to create a pulsing effect.
+    Each frame is defined as a shape so no images are needed.
+-->
+<animation-list xmlns:android="http://schemas.android.com/apk/res/android"
+    android:oneshot="false">
+    <item android:drawable="@drawable/frame1" android:duration="150" />
+    <item android:drawable="@drawable/frame2" android:duration="150" />
+    <item android:drawable="@drawable/frame3" android:duration="150" />
+    <item android:drawable="@drawable/frame4" android:duration="150" />
+</animation-list>

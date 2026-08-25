@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="accent">#FF6F00</color>
+    <color name="background">#F5F5F5</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="divider">#BDBDBD</color>
+    <color name="status_active">#43A047</color>
+    <color name="status_full">#E53935</color>
+    <color name="status_cancelled">#9E9E9E</color>
+    <color name="status_completed">#1E88E5</color>
+    <color name="cat_soccer">#E65100</color>
+    <color name="cat_athletics">#6A1B9A</color>
+    <color name="cat_basketball">#F57F17</color>
+    <color name="cat_netball">#00695C</color>
+    <color name="cat_fitness">#1565C0</color>
+</resources>

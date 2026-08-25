@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">YSAN</string>
+    <string name="nav_overview">Overview</string>
+    <string name="nav_manage">Manage Events</string>
+    <string name="nav_register">Register</string>
+    <string name="create_event">Create Event</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="register_now">Register Now</string>
+    <string name="confirm_registration">Confirm Registration</string>
+    <string name="registration_success">Registration Successful!</string>
+    <string name="done">Done</string>
+    <string name="event_name_hint">Event Name</string>
+    <string name="date_hint">Date &amp; Time (YYYY-MM-DD HH:mm)</string>
+    <string name="venue_hint">Venue</string>
+    <string name="capacity_hint">Capacity</string>
+    <string name="coordinator_hint">Coordinator Name</string>
+    <string name="participant_name_hint">Full Name</string>
+    <string name="email_hint">Email Address</string>
+    <string name="phone_hint">Phone Number</string>
+</resources>
